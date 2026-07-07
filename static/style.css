@@ -1,0 +1,82 @@
+/* Dark Theme Variables */
+:root {
+    --bg-color: #121212;
+    --card-bg: #1e1e1e;
+    --text-color: #ffffff;
+    --primary: #007bff;
+    --success: #28a745;
+    --danger: #dc3545;
+    --warning: #ffc107;
+    --info: #17a2b8;
+}
+
+body.dark-theme {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+body.light-theme {
+    background-color: #ffffff;
+    color: #000000;
+    --bg-color: #ffffff;
+    --card-bg: #f8f9fa;
+    --text-color: #000000;
+}
+
+.card {
+    background-color: var(--card-bg);
+    border: none;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 24px rgba(0,0,0,0.4);
+}
+
+.bg-gradient-primary { background: linear-gradient(45deg, var(--primary), #0056b3); }
+.bg-gradient-secondary { background: linear-gradient(45deg, #6c757d, #495057); }
+.bg-gradient-success { background: linear-gradient(45deg, var(--success), #1e7e34); }
+.bg-gradient-info { background: linear-gradient(45deg, var(--info), #117a8b); }
+
+.btn {
+    border-radius: 25px;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+.fade-in {
+    animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.list-group-item {
+    background-color: var(--card-bg);
+    border-color: #333;
+    transition: background-color 0.3s;
+}
+
+.list-group-item:hover {
+    background-color: #333;
+}
+
+#sentimentChart {
+    max-height: 400px;
+}
+
+@media (max-width: 768px) {
+    .container { padding: 15px; }
+    .card { margin-bottom: 20px; }
+}
+
+.dark-theme .list-group-item {
+    color: #ffffff !important;
+}
